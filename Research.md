@@ -1,0 +1,1 @@
+* We plan to use the latest version of [birdnet](https://github.com/birdnet-team/birdnet-V3.0-dev) in this project
